@@ -42,7 +42,7 @@ section{padding-block:clamp(56px,7vw,92px)}.sub{color:var(--mute);margin-top:12p
 .sec{background:#f1e8ef}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px 64px}
 .items article+article{margin-top:28px;padding-top:28px;border-top:1px solid #d5c2d0}.items p{margin-top:10px}.items .st{margin-top:8px}
 .work{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:44px 48px;margin-top:36px}
-.work article{grid-column:span 2}.work article:nth-child(-n+2){grid-column:span 3}.work article:nth-child(-n+2) h3{font-size:29px}
+.work article{grid-column:span 2}
 .work article{border-top:3px solid var(--rose);padding-top:18px}.work p{margin-top:10px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 72px}.line{border-top:1px solid var(--line)}
 .exp{list-style:none;padding:0;margin:20px 0 0}.exp li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 20px;padding-block:14px;border-bottom:1px solid var(--line)}
@@ -68,7 +68,7 @@ dl{margin:20px 0 0;display:grid;gap:12px}dt{font-weight:700}dd{margin:1px 0 0;op
 .pill{display:inline-block;padding:9px 18px;border-radius:99px;background:var(--ink);color:#fff;text-decoration:none}.leak .pill{background:var(--apricot);color:var(--plum)}
 .duo{position:relative;height:100%;min-height:480px;padding:0!important}.kav .duo img{position:absolute;margin:0;width:47%;height:auto;max-height:none}.kav .duo img:first-child{left:0;top:64px;border-radius:20px}.kav .duo img:last-child{right:7%;top:118px;border-radius:20px 20px 0 0}
 .nav img{height:460px}
-.work{grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:28px}.work article{border:1px solid var(--line);background:#fff;border-radius:18px;padding:22px 24px 24px;display:flex;flex-direction:column}.work .tags{margin-top:auto;padding-top:18px}.work h3{margin-top:18px}.work article:nth-child(-n+2) h3{font-size:25px}.work article:nth-child(n+3) h3{font-size:21px}
+.work{grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:28px}.work article{border:1px solid var(--line);background:#fff;border-radius:18px;padding:22px 24px 24px;display:flex;flex-direction:column}.work .tags{margin-top:auto;padding-top:18px}.work h3{margin-top:18px}.work h3{font-size:22px}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.strip .gap{margin-left:0}.strip .wrap{gap:4px 20px}.duo{min-height:0;height:330px}.kav .duo{margin-top:24px}.kav .duo img:first-child{left:6%;top:14px}.kav .duo img:last-child{top:50px}.nav img{height:270px}.proj .txt{padding:32px 24px 0}}
 @media(max-width:600px){.strip span{flex-basis:100%}}
 .work article{padding:24px 26px}.work h3{margin-top:0!important}.tint{background:#f1e8ef}
@@ -94,8 +94,9 @@ footer{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-cont
 <article><h3>Privacy Assessment of a Public Institution</h3><p>Team project under Amendment 13 to Israel's privacy law. Classified four databases by security level, checked them against the Data Security Regulations, and prepared a remediation plan and budget for a mock board.</p></article>
 <article><h3>INCD Cyber Defense Doctrine 2.0</h3><p>Completed the module on the Israel National Cyber Directorate's framework for organizations.</p></article>
 </div></div></section>
-<section class="tint" id="work"><div class="wrap"><h2>Work</h2><p class="sub">What I've built on the job, across lab software, cloud tools and sales.</p><div class="work">
+<section class="tint" id="work"><div class="wrap"><h2>Work</h2><p class="sub">What I've built on the job, across websites, lab software, cloud tools and sales.</p><div class="work">
 <article><h3>AI Sales Triage</h3><p>A system that researches each new sales lead, scores it and drafts the follow-up.</p><ul class="tags"><li>n8n</li><li>GPT-4o</li><li>Supabase</li><li>Apollo</li><li>Apps Script</li></ul></article>
+<article><h3>Client Websites</h3><p>Freelance work building and maintaining websites, including domains, business email and ongoing support.</p><ul class="tags"><li>WordPress</li><li>Elementor</li><li>Lovable</li><li>Supabase</li></ul></article>
 <article><h3>Labmatrix, a Lab Data Platform</h3><p>Built full-stack features in Java and React for an FDA-validated product, including the audit trail.</p><ul class="tags"><li>Java</li><li>Spring</li><li>React</li><li>ExtJS</li><li>JUnit</li><li>Jenkins</li></ul></article>
 <article><h3>Offline Specimen Scanner</h3><p>A tablet app that identifies lab specimens by barcode at secure sites with no network, then syncs when it reconnects.</p><ul class="tags"><li>React</li></ul></article>
 <article><h3>SFTP Load Testing</h3><p>Tests that simulate thousands of clients connecting at once. Also worked on the React rebuild of the admin UI.</p><ul class="tags"><li>Python</li><li>AWS</li><li>React</li></ul></article>
